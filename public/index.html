@@ -1,0 +1,496 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aura Store | Everyday Luxury</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Announcement Bar -->
+    <div class="announcement">
+        A little luxury, every day.
+        Complimentary delivery on orders over Rs. 5,000
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="header">
+        <nav class="navbar">
+
+            <a href="#" class="logo">aura<span>.</span></a>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#collections">Collections</a>
+                <a href="#shop">Shop</a>
+                <a href="#about">About</a>
+            </div>
+
+            <div class="nav-actions">
+                <button id="searchBtn" aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+
+                <button id="accountBtn" aria-label="My account">
+                    <i class="fa-regular fa-user"></i>
+                </button>
+
+                <button id="cartBtn" aria-label="Shopping bag">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span id="cartCount">0</span>
+                </button>
+
+                <button id="menuBtn" class="menu-btn" aria-label="Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <span class="eyebrow">
+                    THE BEAUTY OF BEING YOU
+                </span>
+
+                <h1>
+                    Confidence<br>
+                    breeds <span>beauty.</span>
+                </h1>
+
+                <p>
+                    Discover thoughtfully curated essentials
+                    that celebrate your individuality.
+                    From signature fragrances to timeless
+                    accessories, find your everyday luxury.
+                </p>
+
+                <a href="#shop" class="primary-btn">
+                    Explore the collection
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <div class="hero-note">
+                    Curated with care. Made for you.
+                </div>
+
+            </div>
+
+            <div class="hero-feature">
+                <img src="images/hero-perfume.jpg.jpg"
+                     alt="Luxury signature fragrance">
+
+                <div class="feature-caption">
+                    <span>01 / THE FRAGRANCE EDIT</span>
+                    <h3>Find your signature.</h3>
+                </div>
+            </div>
+
+            <div class="hero-side">
+
+                <div class="hero-small">
+                    <img src="images/hero-skincare.jpg.png"
+                         alt="Luxury skincare essentials">
+                    <span>The glow collection</span>
+                </div>
+
+                <div class="hero-bottom">
+                    <img src="images/hero-beauty.jpg.png"
+                         alt="Everyday beauty essentials">
+
+                    <a href="#collections"
+                       class="circle-btn"
+                       aria-label="Explore collections">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <p>Small rituals. Beautiful moments.</p>
+
+            </div>
+
+        </section>
+
+        <!-- Store Benefits -->
+        <section class="benefits">
+
+            <div>
+                <i class="fa-solid fa-truck-fast"></i>
+                <span>Nationwide Delivery</span>
+            </div>
+
+            <div>
+                <i class="fa-regular fa-heart"></i>
+                <span>Thoughtfully Curated</span>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>Secure Shopping</span>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-box-open"></i>
+                <span>Beautifully Packed</span>
+            </div>
+
+        </section>
+
+        <!-- Collections Section -->
+        <section class="collections section" id="collections">
+
+            <div class="section-heading">
+                <span class="eyebrow">THE AURA EDIT</span>
+                <h2>Find your everyday luxury.</h2>
+                <p>Explore our carefully selected collections.</p>
+            </div>
+
+            <div class="collection-grid">
+
+                <button class="collection-card"
+                        data-category="Handbags">
+                    <img src="images/tote.png" alt="Handbags">
+                    <div class="collection-info">
+                        <h3>Handbags</h3>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                </button>
+
+                <button class="collection-card"
+                        data-category="Perfumes">
+                    <img src="images/perfume.jpg.jpg" alt="Perfumes">
+                    <div class="collection-info">
+                        <h3>Fragrances</h3>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                </button>
+
+                <button class="collection-card"
+                        data-category="Jewellery">
+                    <img src="images/earrings.png" alt="Jewellery">
+                    <div class="collection-info">
+                        <h3>Jewellery</h3>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                </button>
+
+                <button class="collection-card"
+                        data-category="Skincare">
+                    <img src="images/serum.png" alt="Skincare">
+                    <div class="collection-info">
+                        <h3>Skincare</h3>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                </button>
+
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section class="shop section" id="shop">
+
+            <div class="section-heading">
+                <span class="eyebrow">DISCOVER YOUR FAVOURITES</span>
+                <h2>Little things to love.</h2>
+                <p>Everyday essentials, thoughtfully chosen.</p>
+            </div>
+
+            <div class="shop-toolbar">
+
+                <div class="filters">
+                    <button class="filter-btn active"
+                            data-category="All">All</button>
+
+                    <button class="filter-btn"
+                            data-category="Handbags">Handbags</button>
+
+                    <button class="filter-btn"
+                            data-category="Perfumes">Fragrances</button>
+
+                    <button class="filter-btn"
+                            data-category="Jewellery">Jewellery</button>
+
+                    <button class="filter-btn"
+                            data-category="Skincare">Skincare</button>
+                </div>
+
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="search"
+                           id="searchInput"
+                           placeholder="Find something beautiful..."
+                           aria-label="Search products">
+                </div>
+
+            </div>
+
+            <div class="product-grid" id="productGrid">
+                <p>Loading our collection...</p>
+            </div>
+
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+
+            <div class="about-image">
+                <img src="images/hero-skincare.jpg.png"
+                     alt="The Aura lifestyle">
+            </div>
+
+            <div class="about-content">
+
+                <span class="eyebrow">OUR STORY</span>
+
+                <h2>Beauty begins with you.</h2>
+
+                <p>
+                    At Aura, we believe luxury is not about
+                    having more. It is about finding the little
+                    things that make you feel like yourself.
+                </p>
+
+                <p>
+                    Our collections bring together elegance,
+                    simplicity and everyday comfort.
+                    Because every day deserves a beautiful moment.
+                </p>
+
+                <a href="#shop" class="primary-btn">
+                    Discover Aura
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Shopping Cart -->
+    <div class="overlay" id="overlay" hidden></div>
+
+    <aside class="cart-drawer" id="cartDrawer" hidden>
+
+        <div class="drawer-header">
+            <h2>Your shopping bag</h2>
+            <button id="closeCart" aria-label="Close cart">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <div id="cartItems" class="cart-items">
+            <p>Your shopping bag is empty.</p>
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Subtotal</span>
+                <strong id="cartTotal">Rs. 0</strong>
+            </div>
+
+            <button class="primary-btn" id="checkoutBtn">
+                Proceed to Checkout
+            </button>
+        </div>
+
+    </aside>
+
+    <!-- Login and Registration -->
+    <div class="modal" id="authModal" hidden>
+
+        <div class="modal-content">
+
+            <button class="close-modal" id="closeAuth"
+                    aria-label="Close account window">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <h2 id="authTitle">Welcome to Aura.</h2>
+
+            <p id="authSubtitle">
+                Sign in to your account.
+            </p>
+
+            <form id="authForm">
+
+                <div id="nameGroup" hidden>
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name"
+                           placeholder="Your full name"
+                           autocomplete="name">
+                </div>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email"
+                       placeholder="Your email address"
+                       autocomplete="email" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password"
+                       placeholder="Your password" required>
+
+                <button type="submit"
+                        class="primary-btn"
+                        id="authSubmit">Sign In</button>
+
+                <p id="authMessage" role="status"></p>
+
+            </form>
+
+            <p class="auth-switch">
+                <span id="authSwitchText">New to Aura?</span>
+                <button id="toggleAuth">Create an account</button>
+            </p>
+
+        </div>
+    </div>
+
+    <!-- Product Details -->
+    <div class="modal" id="productModal" hidden>
+        <div class="modal-content product-modal-content">
+
+            <button class="close-modal" id="closeProduct"
+                    aria-label="Close product details">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div id="productDetails"></div>
+
+        </div>
+    </div>
+
+    <!-- Checkout -->
+    <div class="modal" id="checkoutModal" hidden>
+
+        <div class="modal-content">
+
+            <button class="close-modal" id="closeCheckout"
+                    aria-label="Close checkout">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <h2>Complete your order.</h2>
+
+            <form id="checkoutForm">
+
+                <label for="customerName">Full Name</label>
+                <input type="text" id="customerName" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" required>
+
+                <label for="address">Delivery Address</label>
+                <textarea id="address" rows="3" required></textarea>
+
+                <label for="city">City</label>
+                <input type="text" id="city" required>
+
+                <label for="payment">Payment Method</label>
+                <select id="payment">
+                    <option value="cod">Cash on Delivery</option>
+                </select>
+
+                <button type="submit" class="primary-btn">
+                    Place Order
+                </button>
+
+                <p id="checkoutMessage" role="status"></p>
+
+            </form>
+
+        </div>
+    </div>
+
+    <!-- Account and Order History -->
+    <div class="modal" id="accountModal" hidden>
+
+        <div class="modal-content">
+
+            <button class="close-modal" id="closeAccount"
+                    aria-label="Close account">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <h2>My Account</h2>
+
+            <div id="accountDetails"></div>
+
+            <h3>My Orders</h3>
+
+            <div id="orderHistory"></div>
+
+            <button id="logoutBtn" class="primary-btn">
+                Logout
+            </button>
+
+        </div>
+    </div>
+
+    <!-- Notification -->
+    <div id="toast" class="toast" role="status" hidden></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-grid">
+
+            <div class="footer-brand">
+                <a href="#" class="logo">aura<span>.</span></a>
+                <p>Everyday luxury, beautifully curated.</p>
+            </div>
+
+            <div>
+                <h4>Explore</h4>
+                <a href="#home">Home</a>
+                <a href="#collections">Collections</a>
+                <a href="#shop">Shop</a>
+                <a href="#about">Our Story</a>
+            </div>
+
+            <div>
+                <h4>Collections</h4>
+                <a href="#shop">Handbags</a>
+                <a href="#shop">Fragrances</a>
+                <a href="#shop">Jewellery</a>
+                <a href="#shop">Skincare</a>
+            </div>
+
+            <div>
+                <h4>Get in Touch</h4>
+                <p>Islamabad, Pakistan</p>
+                <p>Monday – Saturday</p>
+                <p>10 AM – 6 PM</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Aura Store. All rights reserved.</p>
+            <p>Designed &amp; Developed by Mahnoor Khalid</p>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
